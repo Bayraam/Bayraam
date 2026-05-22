@@ -1,32 +1,48 @@
 # Hi there, I'm Harun 👋
 
-I'm a second-year **Software Engineering** student at **International University of Sarajevo (IUS)** with a growing interest in **Cybersecurity**. I’m passionate about **programming**, **technology**, and **learning new things**. I’m currently focused on building a solid foundation in **software development** and exploring the world of **cybersecurity**.
+I'm a third-year **Software Engineering** student at the 
+**International University of Sarajevo (IUS)**.
 
-## 🌱 What I'm Learning:
-- **Cybersecurity** concepts (Network Security, Ethical Hacking, Cryptography)
-- **Programming** languages (Python, Java, C++)
-- **Software Development** best practices
-- **Algorithm Design** and **Problem Solving**
+I'm building experience in both **software development** and 
+**IT project coordination** — open to opportunities where I can 
+contribute as a developer, business analyst, or project coordinator.
 
-## 💬 Ask me about:
-- **Software Engineering** concepts
-- **Cybersecurity** and best practices
-- **Programming** fundamentals (I'm currently learning the basics)
-- **Hobbies** like making custom perfumes and working out
-- **Islamic Studies** (I enjoy learning and applying my faith in daily life)
+---
 
-## 📚 Fun Facts About Me:
-- I **love** making **custom perfumes** and am working on learning how to create my own.
-- I’m a **dedicated student** and take my studies seriously, but I also make time for my hobbies and self-improvement.
-- I believe in **continuous learning** – I learn something new every day, whether it’s a programming concept, something from the Quran, or life in general.
+## 🛠️ What I'm Working On
 
-## 🚀 My Goals:
-- Improve my skills in **software development** and **cybersecurity**.
-- Participate in **open-source projects** and contribute to the tech community.
-- Continue working on **personal growth** and **spiritual development**.
+- Building projects in **Java**, **Python**, and **C#**
+- Learning **Agile & Scrum** methodologies
+- Strengthening fundamentals in **software architecture**
+- Exploring **AI tools** and their business applications
 
-## 🌍 Find me on:
-https://www.instagram.com/habajramovic/
-https://www.linkedin.com/in/bayramharun/
+---
 
-Thanks for visiting my GitHub! Feel free to explore my repositories and ask me questions.
+## 📁 Featured Projects
+
+| Project | Description | Tech |
+|--------|-------------|------|
+| [Expense Tracker](https://github.com/Bayraam/Expense_Tracker) | Personal finance tracking application | C# |
+| [Image Cropper](https://github.com/Bayraam/ImageCropperProject) | Image processing tool | Python |
+| [Typing Speed](https://github.com/Bayraam/Typing-Speed) | Typing speed test app | Java |
+
+---
+
+## 📜 Certifications
+
+- Fortinet Certified Fundamentals in Cybersecurity
+- Cisco Networking Basics & Packet Tracer
+- Qualys Vulnerability Management Detection & Response
+- Deloitte Australia & Telstra Cyber Job Simulations (Forage)
+- Blue Team Junior Analyst (Security Blue Team)
+
+---
+
+## 🌍 Find me on
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/bayramharun/)
+
+---
+
+*Open to internship opportunities in software development, 
+IT project coordination, or business analysis.*
